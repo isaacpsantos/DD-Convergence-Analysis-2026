@@ -8,6 +8,16 @@ Dynamic Diffusion Finite Element Method**
 
 by Isaac P. Santos - August/2026
 
+## Executar no Google Colab
+
+Clique no botão abaixo para abrir o notebook no Google Colab.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](LINK_DO_COLAB)
+
+> Dica: para manter esta página aberta, abra o link em uma nova guia
+> (Ctrl+clique ou botão direito → "Abrir em nova guia").
+
+
 ## Contents
 
 The repository contains the notebook

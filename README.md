@@ -12,7 +12,7 @@ by Isaac P. Santos - August/2026
 
 Clique no botão abaixo para abrir o notebook no Google Colab.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](DD_Convergence_Analysis_Reproducibility_2026.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/isaacpsantos/DD-Convergence-Analysis-2026/blob/main/DD_Convergence_Analysis_Reproducibility_2026.ipynb)
 
 > Dica: para manter esta página aberta, abra o link em uma nova guia
 > (Ctrl+clique ou botão direito → "Abrir em nova guia").
